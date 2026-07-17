@@ -1,2 +1,2 @@
 # learnQt6from0
-从零开始学习Qt6
+## Qt6学习笔记： https://github.com/wangwenx190/notes/blob/master/qt.zh.cn.md
